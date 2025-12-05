@@ -1,1 +1,10 @@
 venv/
+env.py
+env.py.*
+__pycache__/
+*.pyc
+.DS_Store
+logs/
+.cache/
+*.log
+*.sqlite3
